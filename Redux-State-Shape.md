@@ -1,4 +1,4 @@
-state = { session:
+`state = { session:
             { user: 
                  { email, firstName, lastName, username, id}
              }
